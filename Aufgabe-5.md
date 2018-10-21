@@ -1,1 +1,1 @@
-![unser objektdiagram zu Aufgabe 5](C:/Users/Julia/Documents/Uni/3.Semester/Software_Engineering/objektdiagram.png)
+![Objektdiagram Aufgabe 5](https://github.com/sweIhm-ws2018-19/skillproject-fr-22.git/objektdiagram.png)
