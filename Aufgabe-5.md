@@ -1,1 +1,1 @@
-![Objektdiagram Aufgabe 5](https://github.com/sweIhm-ws2018-19/skillproject-fr-22.git/objektdiagram.png)
+![objektdiagram](https://user-images.githubusercontent.com/43878732/47267772-81fcf380-d548-11e8-9ccd-0ab1e0e465f0.png)
