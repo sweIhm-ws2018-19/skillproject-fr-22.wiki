@@ -1,0 +1,1 @@
+![unser objektdiagram zu Aufgabe 5](C:/Users/Julia/Documents/Uni/3.Semester/Software_Engineering/objektdiagram.png)
