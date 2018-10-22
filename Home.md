@@ -1,3 +1,3 @@
 Welcome to the skillproject-fr-22 wiki!
 
-we started with exercise 4!
+we finished exercise 4 and 5!
