@@ -1,1 +1,1 @@
-[        Aufgabe 4](         skillproject-fr-22/UML/Aufgabe_4.zip)
+[Aufgabe_4.zip](https://github.com/sweIhm-ws2018-19/skillproject-fr-22/files/2499763/Aufgabe_4.zip)
