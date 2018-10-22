@@ -1,5 +1,6 @@
-[skillproject-fr-22\UML\Aufgabe_4.java](skillproject-fr-22\UML\Aufgabe_4.java)
-public class Adresse {
+[sweIhm-ws2018-19/skillproject-fr-22/UML/Aufgabe_4.java](sweIhm-ws2018-19/skillproject-fr-22/UML/Aufgabe_4.java)
+
+`public class Adresse {
     private String strasse;
     private int hausnummer;
     private String plz;
@@ -37,4 +38,4 @@ public class Privatkunde extends Kunde {
     private String vorname;
     private String nachname;
     private Adresse postAdresse;
-}
+}`
