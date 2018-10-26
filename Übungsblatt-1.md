@@ -1,4 +1,5 @@
-[sweIhm-ws2018-19/skillproject-fr-22/UML/Aufgabe_4.java](sweIhm-ws2018-19/skillproject-fr-22/UML/Aufgabe_4.java)
+Aufgabe 4
+
 
 
     public class Adresse {  
@@ -38,3 +39,5 @@
         private String nachname;
         private Adresse postAdresse;
     }
+
+auch zu finden unter [sweIhm-ws2018-19/skillproject-fr-22/UML/Aufgabe_4.java](sweIhm-ws2018-19/skillproject-fr-22/UML/Aufgabe_4.java)
