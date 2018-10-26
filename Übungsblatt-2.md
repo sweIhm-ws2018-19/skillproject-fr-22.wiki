@@ -1,8 +1,9 @@
 *offensichtlich ist noch nichts endgültig*
 
 # Aufgabe 1
+![aufgabe1](https://user-images.githubusercontent.com/43878732/47593324-32b72880-d977-11e8-9c3d-4745f8ed4ab7.png)
 
-
+[link einfügen](link)
 
 # Aufgabe 2
 ![aufgabe2 3](https://user-images.githubusercontent.com/43878732/47356704-1a1fe780-d6c5-11e8-831e-f9768f3cf470.png)
