@@ -19,7 +19,7 @@
 [link einfügen](link)
 
 ## Aufgabe 2
-<img src="https://user-images.githubusercontent.com/43878732/47356704-1a1fe780-d6c5-11e8-831e-f9768f3cf470.png" width="350">
+<img src="https://user-images.githubusercontent.com/43878732/47595517-17511b00-d981-11e8-9d3d-4212b850b9ad.png" width="700">
 
 
 [link einfügen](link)
