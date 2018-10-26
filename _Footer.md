@@ -1,1 +1,0 @@
-wozu sind footer überhaupt da
