@@ -55,7 +55,7 @@ width="400">
 
 ### Aufgabe 8
 <img src="https://user-images.githubusercontent.com/43878904/47661263-fb27c680-db98-11e8-9c43-df07ad933544.png"
-width =600 height=600>
+width =600 height=400>
       
 
 
