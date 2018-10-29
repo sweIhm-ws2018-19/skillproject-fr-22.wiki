@@ -1,6 +1,6 @@
 *offensichtlich ist noch nichts endgültig*
 
-Alle Lösungen befinden sich auch im UML-Ordner unter sweIhm-ws2018-19/skillproject-fr-22/UML.
+Alle Lösungen befinden sich auch im UML-Ordner unter sweIhm-ws2018-19/skillproject-fr-22/UML/Übungsblatt_2.
 
 ### Inhalt
 
