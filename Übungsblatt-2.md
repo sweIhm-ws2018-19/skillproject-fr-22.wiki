@@ -54,7 +54,9 @@ width="400">
 
 
 ### Aufgabe 8
-*ergebnis einfügen*
+<img src=skillproject-fr-22/UML/Übungsblatt_2/Aufgabe_8.png
+width =400>
+      
 
 
 
