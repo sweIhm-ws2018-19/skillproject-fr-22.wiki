@@ -54,7 +54,7 @@ width="400">
 
 
 ### Aufgabe 8
-<img src=skillproject-fr-22/UML/Übungsblatt_2/Aufgabe_8.png
+<img src="https://user-images.githubusercontent.com/43878904/47661263-fb27c680-db98-11e8-9c43-df07ad933544.png"
 width =400>
       
 
