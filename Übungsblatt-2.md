@@ -1,5 +1,7 @@
 *offensichtlich ist noch nichts endgültig*
 
+Alle Lösungen befinden sich auch im UML-Ordner unter sweIhm-ws2018-19/skillproject-fr-22/UML
+
 ### Inhalt
 
    [Aufgabe 1](#aufgabe-1)  
@@ -16,47 +18,47 @@
 ## Aufgabe 1
 <img src="https://user-images.githubusercontent.com/43878732/47593324-32b72880-d977-11e8-9c3d-4745f8ed4ab7.png" width="400">
 
-[link einfügen](link)
+
 
 ## Aufgabe 2
 <img src="https://user-images.githubusercontent.com/43878732/47595517-17511b00-d981-11e8-9d3d-4212b850b9ad.png" width="600">
 
 
-[link einfügen](link)
+
 
 ## Aufgabe 3
 *ergebnis einfügen*
 
-[link einfügen](link)
+
 
 ## Aufgabe 4
 
 <img src="https://user-images.githubusercontent.com/43878732/47639559-debc6780-db61-11e8-8c4d-e67e571fd560.png" width="600">
 
-[link einfügen](link)
+
 
 ## Aufgabe 5
 <img src="https://user-images.githubusercontent.com/43779031/47644826-868c6200-db6f-11e8-8048-7c0718fec384.png"
 width="400">
 
-[link einfügen](link)
+
 
 ## Aufgabe 6
 *ergebnis einfügen*
 
-[link einfügen](link)
+
 
 ## Aufgabe 7
 *ergebnis einfügen*
 
-[link einfügen](link)
+
 
 ## Aufgabe 8
 *ergebnis einfügen*
 
-[link einfügen](link)
+
 
 ## Aufgabe 9
 *ergebnis einfügen*
 
-[link einfügen](link)
+
