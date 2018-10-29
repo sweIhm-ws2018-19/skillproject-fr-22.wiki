@@ -14,12 +14,12 @@
 
 
 ## Aufgabe 1
-<img src="https://user-images.githubusercontent.com/43878732/47593324-32b72880-d977-11e8-9c3d-4745f8ed4ab7.png" width="500">
+<img src="https://user-images.githubusercontent.com/43878732/47593324-32b72880-d977-11e8-9c3d-4745f8ed4ab7.png" width="400">
 
 [link einfügen](link)
 
 ## Aufgabe 2
-<img src="https://user-images.githubusercontent.com/43878732/47595517-17511b00-d981-11e8-9d3d-4212b850b9ad.png" width="700">
+<img src="https://user-images.githubusercontent.com/43878732/47595517-17511b00-d981-11e8-9d3d-4212b850b9ad.png" width="600">
 
 
 [link einfügen](link)
@@ -30,7 +30,8 @@
 [link einfügen](link)
 
 ## Aufgabe 4
-*ergebnis einfügen*
+
+<img src="https://user-images.githubusercontent.com/43878732/47639559-debc6780-db61-11e8-8c4d-e67e571fd560.png" width="600">
 
 [link einfügen](link)
 
