@@ -14,12 +14,12 @@ Alle Lösungen befinden sich auch im UML-Ordner unter sweIhm-ws2018-19/skillproj
 
 
 ### Aufgabe 1
-.center<img src="https://user-images.githubusercontent.com/43878732/47593324-32b72880-d977-11e8-9c3d-4745f8ed4ab7.png" width="600">
+............<img src="https://user-images.githubusercontent.com/43878732/47593324-32b72880-d977-11e8-9c3d-4745f8ed4ab7.png" width="600">
 
 
 
 ### Aufgabe 2
-<img src="https://user-images.githubusercontent.com/43878732/47595517-17511b00-d981-11e8-9d3d-4212b850b9ad.png" width="900">
+                          <img src="https://user-images.githubusercontent.com/43878732/47595517-17511b00-d981-11e8-9d3d-4212b850b9ad.png" width="900">
 
 
 
