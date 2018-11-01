@@ -37,7 +37,7 @@ width ="600">
 
 ### Aufgabe 5
 <img src="https://user-images.githubusercontent.com/43779031/47644826-868c6200-db6f-11e8-8048-7c0718fec384.png"
-width="500">
+width="400">
 
 
 
