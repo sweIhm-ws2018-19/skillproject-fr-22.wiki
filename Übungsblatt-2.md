@@ -19,7 +19,7 @@ Alle Lösungen befinden sich auch im UML-Ordner unter sweIhm-ws2018-19/skillproj
 
 
 ### Aufgabe 2
-<img src="https://user-images.githubusercontent.com/43878732/47595517-17511b00-d981-11e8-9d3d-4212b850b9ad.png" width="900">
+<img src="https://user-images.githubusercontent.com/43878732/47595517-17511b00-d981-11e8-9d3d-4212b850b9ad.png" width="1000">
 
 
 
