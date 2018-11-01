@@ -14,7 +14,7 @@ Alle Lösungen befinden sich auch im UML-Ordner unter sweIhm-ws2018-19/skillproj
 
 
 ### Aufgabe 1
-<img src="https://user-images.githubusercontent.com/43878732/47593324-32b72880-d977-11e8-9c3d-4745f8ed4ab7.png" width="700">
+<img src="https://user-images.githubusercontent.com/43878732/47593324-32b72880-d977-11e8-9c3d-4745f8ed4ab7.png" width="600">
 
 
 
@@ -26,25 +26,24 @@ Alle Lösungen befinden sich auch im UML-Ordner unter sweIhm-ws2018-19/skillproj
 
 ### Aufgabe 3
 <img src="https://user-images.githubusercontent.com/43878732/47731982-91292300-dc65-11e8-8f1e-7b1beab0512b.png"
-width ="700">
+width ="600">
 
 
 
 ### Aufgabe 4
-
-<img src="https://user-images.githubusercontent.com/43878732/47639559-debc6780-db61-11e8-8c4d-e67e571fd560.png" width="700">
+<img src="https://user-images.githubusercontent.com/43878732/47639559-debc6780-db61-11e8-8c4d-e67e571fd560.png" width="900">
 
 
 
 ### Aufgabe 5
 <img src="https://user-images.githubusercontent.com/43779031/47644826-868c6200-db6f-11e8-8048-7c0718fec384.png"
-width="400">
+width="500">
 
 
 
 ### Aufgabe 6
 <img src="https://user-images.githubusercontent.com/43879315/47860866-db3f0f80-ddf1-11e8-8df3-634fa47c3224.png"
-width="400">
+width="900">
 
 
 ### Aufgabe 7
