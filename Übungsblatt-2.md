@@ -53,13 +53,13 @@ width="400">
 
 ### Aufgabe 8
 <img src="https://user-images.githubusercontent.com/43878904/47663246-d897ac80-db9c-11e8-81d1-7421c35f6d31.png"
-width =600 height=350>
+width =600 >
       
 
 
 
 ### Aufgabe 9
-<img src="https://user-images.githubusercontent.com/43878904/47865235-f4e55480-ddfb-11e8-965b-60a9a061b7db.png" width="700">
+<img src="https://user-images.githubusercontent.com/43878904/47865235-f4e55480-ddfb-11e8-965b-60a9a061b7db.png" width="900">
 
 
 
