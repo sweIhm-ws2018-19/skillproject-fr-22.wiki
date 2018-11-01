@@ -1,1 +1,0 @@
-![](![aufgabe 7](https://user-images.githubusercontent.com/43879315/47853310-a1b0d900-ddde-11e8-8878-7a7c69d2387f.png))
