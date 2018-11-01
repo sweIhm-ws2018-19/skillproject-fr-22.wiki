@@ -59,7 +59,7 @@ width =600 >
 
 
 ### Aufgabe 9
-<img src="https://user-images.githubusercontent.com/43878904/47865235-f4e55480-ddfb-11e8-965b-60a9a061b7db.png" size="400">
+<img src="https://user-images.githubusercontent.com/43878904/47865235-f4e55480-ddfb-11e8-965b-60a9a061b7db.png" size="900">
 
 
 
