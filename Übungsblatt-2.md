@@ -42,7 +42,7 @@ width="400">
 
 
 ### Aufgabe 6
-*ergebnis einfügen*
+![aufgabe_6 2](https://user-images.githubusercontent.com/43879315/47860866-db3f0f80-ddf1-11e8-8df3-634fa47c3224.png)
 
 
 
