@@ -25,7 +25,8 @@ Alle Lösungen befinden sich auch im UML-Ordner unter sweIhm-ws2018-19/skillproj
 
 
 ### Aufgabe 3
-*ergebnis einfügen*
+<img src="https://user-images.githubusercontent.com/43878732/47731982-91292300-dc65-11e8-8f1e-7b1beab0512b.png"
+width ="400">
 
 
 
