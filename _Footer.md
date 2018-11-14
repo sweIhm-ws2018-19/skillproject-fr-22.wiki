@@ -2,7 +2,7 @@
 
 FK07:
 
-Valentin Garbe, Lukas Gradl, Phillip Kamilli, Julia Ktitareva
+Valentin Garbe, Lukas Gradl, Philipp Kamilli, Julia Ktitareva
 
 FK14:
 
