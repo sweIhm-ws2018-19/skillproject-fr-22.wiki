@@ -93,17 +93,17 @@
 
 |Name|Zubereitung abbrechen   |  
 |---|---|
-|Kurzbeschreibung   |   |   
-|Akteure   |   |   
-|Auslöser   |   |  
-|Vorbedingungen   |   | 
-|Eingehende Informationen   |   | 
-|Ergebnis(se)   |   | 
-|Ablauf   |   | 
-|Alternativen   |   |
-|Offene Punkte   |   | 
+|Kurzbeschreibung   | Der Akteur kann die Zubereitung komplett abrechen  |   
+|Akteure   | User  |   
+|Auslöser   |  Der Akteur sagt Abbruch |  
+|Vorbedingungen   |  keine | 
+|Eingehende Informationen   |  keine | 
+|Ergebnis(se)   |  Programm wird abgebrochen  | 
+|Ablauf   | 1. Programm wird abgebrochen  | 
+|Alternativen   |  keine |
+|Offene Punkte   |  keine | 
 |Änderungshistorie   |15.11.2018 erstellt - Julia & Philipp   | 
-|Sonstiges, Anmerkungen   |   | 
+|Sonstiges, Anmerkungen   |  keine | 
 
 |Name|Hilfe   |  
 |---|---|
