@@ -127,8 +127,7 @@
 |Vorbedingungen   |  keine | 
 |Eingehende Informationen   |  Art der Musik | 
 |Ergebnis(se)   | Musik wird abgespielt | 
-|Ablauf   | 1. Äußerung analysieren | 
-|         | 2. Gewünschte Musik abspielen |
+|Ablauf   | 1. Äußerung analysieren 2. Gewünschte Musik abspielen | 
 |Alternativen   |   |
 |Offene Punkte   |  keine | 
 |Änderungshistorie   |15.11.2018 erstellt - Julia & Philipp & Valentin  | 
