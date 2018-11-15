@@ -65,23 +65,23 @@
 
 |Name|Zutaten auf Einkaufsliste setzen   |  
 |---|---|
-|Kurzbeschreibung   |   |   
-|Akteure   |   |   
-|Auslöser   |   |  
-|Vorbedingungen   |   | 
-|Eingehende Informationen   |   | 
-|Ergebnis(se)   |   | 
-|Ablauf   |   | 
-|Alternativen   |   |
-|Offene Punkte   |   | 
+|Kurzbeschreibung   | Der Akteur kann Zutaten auf seine in Alexa schon integrierte Einkaufsliste setzen.Z.B. "Setz Karotten auf die Einkaufsliste"  |   
+|Akteure   | User  |   
+|Auslöser   |  Der Akteur sagt "setz Zutat auf Einkaufsliste" |  
+|Vorbedingungen   | Rezept ist ausgewählt  | 
+|Eingehende Informationen   |  Zutat die auf Einkaufsliste gesetzt wird | 
+|Ergebnis(se)   |  Zutat wird auf Einkaufsliste gesetzt | 
+|Ablauf   | 1. Äußerung analysieren 2. Zutat auf Einkaufsliste setzten  | 
+|Alternativen   |  keine |
+|Offene Punkte   | keine  | 
 |Änderungshistorie   |15.11.2018 erstellt - Julia & Philipp   | 
-|Sonstiges, Anmerkungen   |   | 
+|Sonstiges, Anmerkungen   | keine  | 
 
 |Name|Zubereitung beginnen   |  
 |---|---|
 |Kurzbeschreibung   |  Man beginnt die Zubereitung des ausgewählten Rezepts |   
 |Akteure   |  User |   
-|Auslöser   |  Akteur sagt Start |  
+|Auslöser   |  Akteur sagt "Start" |  
 |Vorbedingungen   |  Ein ausgewähltes Rezept | 
 |Eingehende Informationen   | keine  | 
 |Ergebnis(se)   |  keine | 
@@ -95,7 +95,7 @@
 |---|---|
 |Kurzbeschreibung   | Der Akteur kann die Zubereitung komplett abrechen  |   
 |Akteure   | User  |   
-|Auslöser   |  Der Akteur sagt Abbruch |  
+|Auslöser   |  Der Akteur sagt "Abbruch" |  
 |Vorbedingungen   |  keine | 
 |Eingehende Informationen   |  keine | 
 |Ergebnis(se)   |  Programm wird abgebrochen  | 
@@ -109,7 +109,7 @@
 |---|---|
 |Kurzbeschreibung   | Der Akteur bekommt gesagt was seine derzeitigen Optionen sind z.B. Schritt wiederholen oder weiter  |   
 |Akteure   | User  |   
-|Auslöser   |  Der Auslöser sagt Hilfe |  
+|Auslöser   |  Der Auslöser sagt "Hilfe" |  
 |Vorbedingungen   | keine  | 
 |Eingehende Informationen   | keine  | 
 |Ergebnis(se)   | keine  | 
@@ -123,7 +123,7 @@
 |---|---|
 |Kurzbeschreibung   | Der Akteur kann während dem Kochen Musik hören, z.B. während Vorgängen die länger dauern wie Kartoffeln schälen  |   
 |Akteure   |  User |   
-|Auslöser   | Der Akteur sagt Musik |  
+|Auslöser   | Der Akteur sagt "Musik" |  
 |Vorbedingungen   |  keine | 
 |Eingehende Informationen   |  Art der Musik | 
 |Ergebnis(se)   | Musik wird abgespielt | 
