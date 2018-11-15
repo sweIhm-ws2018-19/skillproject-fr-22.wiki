@@ -79,17 +79,17 @@
 
 |Name|Zubereitung beginnen   |  
 |---|---|
-|Kurzbeschreibung   |   |   
-|Akteure   |   |   
-|Auslöser   |   |  
-|Vorbedingungen   |   | 
-|Eingehende Informationen   |   | 
-|Ergebnis(se)   |   | 
-|Ablauf   |   | 
-|Alternativen   |   |
-|Offene Punkte   |   | 
-|Änderungshistorie   |15.11.2018 erstellt - Julia & Philipp   | 
-|Sonstiges, Anmerkungen   |   | 
+|Kurzbeschreibung   |  Man beginnt die Zubereitung des ausgewählten Rezepts |   
+|Akteure   |  User |   
+|Auslöser   |  Akteur sagt Start |  
+|Vorbedingungen   |  Ein ausgewähltes Rezept | 
+|Eingehende Informationen   | keine  | 
+|Ergebnis(se)   |  keine | 
+|Ablauf   | 1. Der erste Zubereitungsschritt wird wiedergegeben  | 
+|Alternativen   |  keine |
+|Offene Punkte   | keine  | 
+|Änderungshistorie   |15.11.2018 erstellt - Julia & Philipp & Valentin   | 
+|Sonstiges, Anmerkungen   |  keine | 
 
 |Name|Zubereitung abbrechen   |  
 |---|---|
@@ -102,7 +102,7 @@
 |Ablauf   | 1. Programm wird abgebrochen  | 
 |Alternativen   |  keine |
 |Offene Punkte   |  keine | 
-|Änderungshistorie   |15.11.2018 erstellt - Julia & Philipp   | 
+|Änderungshistorie   |15.11.2018 erstellt - Julia & Philipp & Valentin   | 
 |Sonstiges, Anmerkungen   |  keine | 
 
 |Name|Hilfe   |  
