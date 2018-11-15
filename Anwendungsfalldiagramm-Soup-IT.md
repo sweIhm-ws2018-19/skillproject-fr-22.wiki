@@ -105,21 +105,21 @@
 |Änderungshistorie   |15.11.2018 erstellt - Julia & Philipp   | 
 |Sonstiges, Anmerkungen   |   | 
 
-|Name|Musik   |  
-|---|---|
-|Kurzbeschreibung   |   |   
-|Akteure   |   |   
-|Auslöser   |   |  
-|Vorbedingungen   |   | 
-|Eingehende Informationen   |   | 
-|Ergebnis(se)   |   | 
-|Ablauf   |   | 
-|Alternativen   |   |
-|Offene Punkte   |   | 
-|Änderungshistorie   |15.11.2018 erstellt - Julia & Philipp   | 
-|Sonstiges, Anmerkungen   |   | 
-
 |Name|Hilfe   |  
+|---|---|
+|Kurzbeschreibung   | Der Akteur bekommt gesagt was seine derzeitigen Optionen sind z.B. Schritt wiederholen oder weiter  |   
+|Akteure   | User  |   
+|Auslöser   |  Der Auslöser sagt Hilfe |  
+|Vorbedingungen   | keine  | 
+|Eingehende Informationen   | keine  | 
+|Ergebnis(se)   | keine  | 
+|Ablauf   | Wiedergabe der Optionen  | 
+|Alternativen   |  keine |
+|Offene Punkte   | keine  | 
+|Änderungshistorie   |15.11.2018 erstellt - Julia & Philipp & Valentin  | 
+|Sonstiges, Anmerkungen   |  keine | 
+
+|Name|Musik   |  
 |---|---|
 |Kurzbeschreibung   | Der Akteur kann während dem Kochen Musik hören, z.B. während Vorgängen die länger dauern wie Kartoffeln schälen  |   
 |Akteure   |  User |   
@@ -128,7 +128,7 @@
 |Eingehende Informationen   |  Art der Musik | 
 |Ergebnis(se)   | Musik wird abgespielt | 
 |Ablauf   | 1. Äußerung analysieren 2. Gewünschte Musik abspielen | 
-|Alternativen   |   |
+|Alternativen   |  keine |
 |Offene Punkte   |  keine | 
 |Änderungshistorie   |15.11.2018 erstellt - Julia & Philipp & Valentin  | 
 |Sonstiges, Anmerkungen   | keine  | 
