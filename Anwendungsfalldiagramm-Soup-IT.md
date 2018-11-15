@@ -5,7 +5,7 @@
 ## Anwendungsfallbeschreibungen
 
 
-|Name|   |  
+|Name|Soup-IT einrichten   |  
 |---|---|
 |Kurzbeschreibung   |   |   
 |Akteure   |   |   
@@ -21,7 +21,7 @@
 
 
 
-|Name|   |  
+|Name|Zutatenliste nennen   |  
 |---|---|
 |Kurzbeschreibung   |   |   
 |Akteure   |   |   
@@ -35,7 +35,7 @@
 |Änderungshistorie   |15.11.2018 erstellt - Julia & Philipp   | 
 |Sonstiges, Anmerkungen   |   | 
 
-|Name|   |  
+|Name|Rezeptvorschläge bekommen   |  
 |---|---|
 |Kurzbeschreibung   |   |   
 |Akteure   |   |   
@@ -49,7 +49,7 @@
 |Änderungshistorie   |15.11.2018 erstellt - Julia & Philipp   | 
 |Sonstiges, Anmerkungen   |   | 
 
-|Name|   |  
+|Name|Rezept auswählen   |  
 |---|---|
 |Kurzbeschreibung   |   |   
 |Akteure   |   |   
@@ -63,7 +63,7 @@
 |Änderungshistorie   |15.11.2018 erstellt - Julia & Philipp   | 
 |Sonstiges, Anmerkungen   |   | 
 
-|Name|   |  
+|Name|Zutaten auf Einkaufsliste setzen   |  
 |---|---|
 |Kurzbeschreibung   |   |   
 |Akteure   |   |   
@@ -77,7 +77,7 @@
 |Änderungshistorie   |15.11.2018 erstellt - Julia & Philipp   | 
 |Sonstiges, Anmerkungen   |   | 
 
-|Name|   |  
+|Name|Zubereitung beginnen   |  
 |---|---|
 |Kurzbeschreibung   |   |   
 |Akteure   |   |   
@@ -91,7 +91,7 @@
 |Änderungshistorie   |15.11.2018 erstellt - Julia & Philipp   | 
 |Sonstiges, Anmerkungen   |   | 
 
-|Name|   |  
+|Name|Zubereitung abbrechen   |  
 |---|---|
 |Kurzbeschreibung   |   |   
 |Akteure   |   |   
@@ -105,7 +105,7 @@
 |Änderungshistorie   |15.11.2018 erstellt - Julia & Philipp   | 
 |Sonstiges, Anmerkungen   |   | 
 
-|Name|   |  
+|Name|Musik   |  
 |---|---|
 |Kurzbeschreibung   |   |   
 |Akteure   |   |   
@@ -119,7 +119,7 @@
 |Änderungshistorie   |15.11.2018 erstellt - Julia & Philipp   | 
 |Sonstiges, Anmerkungen   |   | 
 
-|Name|   |  
+|Name|Hilfe   |  
 |---|---|
 |Kurzbeschreibung   |   |   
 |Akteure   |   |   
