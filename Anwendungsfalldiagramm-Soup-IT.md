@@ -11,16 +11,14 @@
 |Akteure   |   |   
 |Auslöser   |   |  
 |Vorbedingungen   |   | 
-|   |   | 
-|   |   | 
-|   |   | 
+|Eingehende Informationen   |   | 
+|Ergebnis(se)   |   | 
+|Ablauf   |   | 
+|Alternativen   |   |
+|Offene Punkte   |   | 
+|Änderungshistorie   |15.11.2018   | 
+|Sonstiges, Anmerkungen   |   | 
 
-|   |   |
-|   |   | 
-|   |   | 
-|   |   | 
-|   |   | 
-|   |   | 
  Lieblingsfarbe eingeben (UC 2)
  Der Akteur teilt dem Skill seine Lieblingsfarbe mit. Der Akteur sagt
 z.B. 'Meine Lieblingsfarbe ist blau.'. Die Lieblingsfarbe wird zur
