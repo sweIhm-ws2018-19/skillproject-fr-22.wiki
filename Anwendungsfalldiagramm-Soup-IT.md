@@ -1,6 +1,6 @@
 ## Anwendungsfalldiagramm
 
-![anwenungsfall](https://user-images.githubusercontent.com/43879315/48561755-f2512780-e8f0-11e8-8f2c-ce7bfd377475.png)
+![anwendungsfall](https://user-images.githubusercontent.com/43879315/48561755-f2512780-e8f0-11e8-8f2c-ce7bfd377475.png)
 
 ## Anwendungsfallbeschreibungen
 
@@ -40,41 +40,41 @@
 |Kurzbeschreibung   |   |   
 |Akteure   |   |   
 |Auslöser   |   |  
-|Vorbedingungen   |   | 
+|Vorbedingungen   | Vom Akteur genannte Zutaten  | 
 |Eingehende Informationen   |   | 
 |Ergebnis(se)   |   | 
 |Ablauf   |   | 
-|Alternativen   |   |
-|Offene Punkte   |   | 
+|Alternativen   | keine  |
+|Offene Punkte   |  keine | 
 |Änderungshistorie   |15.11.2018 erstellt - Julia & Philipp   | 
-|Sonstiges, Anmerkungen   |   | 
+|Sonstiges, Anmerkungen   |  keine | 
 
 |Name|Rezept auswählen   |  
 |---|---|
-|Kurzbeschreibung   |   |   
-|Akteure   |   |   
-|Auslöser   |   |  
-|Vorbedingungen   |   | 
-|Eingehende Informationen   |   | 
-|Ergebnis(se)   |   | 
-|Ablauf   |   | 
-|Alternativen   |   |
-|Offene Punkte   |   | 
-|Änderungshistorie   |15.11.2018 erstellt - Julia & Philipp   | 
-|Sonstiges, Anmerkungen   |   | 
+|Kurzbeschreibung   |  Der Akteur wählt sein ausgewähltes Rezept aus einer Liste von Rezepten aus. Das Rezept wird gespeichert. Z.B Kartoffelsuppe |   
+|Akteure   |  User |   
+|Auslöser   | Der Akteur sagt den Namen des Rezepts  |  
+|Vorbedingungen   |  Liste an Rezepten | 
+|Eingehende Informationen   | Das zu speichernde Rezept  | 
+|Ergebnis(se)   | Ausgewähltes Rezept ist gespeichert  | 
+|Ablauf   |  1. Äußerung analysieren 2. Das Rezept wird gespeichert | 
+|Alternativen   |  keine |
+|Offene Punkte   | keine  | 
+|Änderungshistorie   |15.11.2018 erstellt - Julia & Philipp & Valentin  | 
+|Sonstiges, Anmerkungen   | keine  | 
 
 |Name|Zutaten auf Einkaufsliste setzen   |  
 |---|---|
 |Kurzbeschreibung   | Der Akteur kann Zutaten auf seine in Alexa schon integrierte Einkaufsliste setzen.Z.B. "Setz Karotten auf die Einkaufsliste"  |   
 |Akteure   | User  |   
 |Auslöser   |  Der Akteur sagt "setz Zutat auf Einkaufsliste" |  
-|Vorbedingungen   | Rezept ist ausgewählt  | 
+|Vorbedingungen   | Rezept ist gespeichert  | 
 |Eingehende Informationen   |  Zutat die auf Einkaufsliste gesetzt wird | 
-|Ergebnis(se)   |  Zutat wird auf Einkaufsliste gesetzt | 
+|Ergebnis(se)   |  Zutat ist auf der Einkaufsliste | 
 |Ablauf   | 1. Äußerung analysieren 2. Zutat auf Einkaufsliste setzten  | 
 |Alternativen   |  keine |
 |Offene Punkte   | keine  | 
-|Änderungshistorie   |15.11.2018 erstellt - Julia & Philipp   | 
+|Änderungshistorie   |15.11.2018 erstellt - Julia & Philipp & Valentin   | 
 |Sonstiges, Anmerkungen   | keine  | 
 
 |Name|Zubereitung beginnen   |  
@@ -109,7 +109,7 @@
 |---|---|
 |Kurzbeschreibung   | Der Akteur bekommt gesagt was seine derzeitigen Optionen sind z.B. Schritt wiederholen oder weiter  |   
 |Akteure   | User  |   
-|Auslöser   |  Der Auslöser sagt "Hilfe" |  
+|Auslöser   |  Der Akteur sagt "Hilfe" |  
 |Vorbedingungen   | keine  | 
 |Eingehende Informationen   | keine  | 
 |Ergebnis(se)   | keine  | 
