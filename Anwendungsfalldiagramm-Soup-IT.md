@@ -31,22 +31,22 @@
 |Ergebnis(se)   |   | 
 |Ablauf   |   | 
 |Alternativen   |   |
-|Offene Punkte   |   | 
+|Offene Punkte   | keine  | 
 |Änderungshistorie   |15.11.2018 erstellt - Julia & Philipp   | 
-|Sonstiges, Anmerkungen   |   | 
+|Sonstiges, Anmerkungen   | keine  | 
 
 |Name|Rezeptvorschläge bekommen   |  
 |---|---|
-|Kurzbeschreibung   |   |   
-|Akteure   |   |   
-|Auslöser   |   |  
+|Kurzbeschreibung   | Der Akteur bekommt Rezepte ausgegeben die zu seinen vorhandenen Zutaten passen. Z.B hat er Kartoffeln und daher wird unter anderem die Kartoffelsuppe für ihn ausgegeben  |   
+|Akteure   |  User |   
+|Auslöser   |  Der Akteur sagt Vorschläge |  
 |Vorbedingungen   | Vom Akteur genannte Zutaten  | 
-|Eingehende Informationen   |   | 
-|Ergebnis(se)   |   | 
-|Ablauf   |   | 
+|Eingehende Informationen   | keine  | 
+|Ergebnis(se)   | keine  | 
+|Ablauf   | 1. Vorhandene Zutaten werden ausgelesen 2. Rezepte mit Zutaten abgleichen und passende raussuchen 3. Liste mit Rezepten ausgeben  | 
 |Alternativen   | keine  |
 |Offene Punkte   |  keine | 
-|Änderungshistorie   |15.11.2018 erstellt - Julia & Philipp   | 
+|Änderungshistorie   |15.11.2018 erstellt - Julia & Philipp & Valentin  | 
 |Sonstiges, Anmerkungen   |  keine | 
 
 |Name|Rezept auswählen   |  
