@@ -7,17 +7,17 @@
 
 |Name|Soup-IT einrichten   |  
 |---|---|
-|Kurzbeschreibung   |   |   
-|Akteure   |   |   
-|Auslöser   |   |  
-|Vorbedingungen   |   | 
-|Eingehende Informationen   |   | 
-|Ergebnis(se)   |   | 
-|Ablauf   |   | 
+|Kurzbeschreibung   |  Der Akteur soll einmalig beim ersten mal verschiedene Nutzer und default Werte setzen können, die gespeichert werden, wie z.B. Allergien die Nutzer 1 hat oder dass Nutzer 2 Vegetarier ist und Emil heißt. |   
+|Akteure   |  User |   
+|Auslöser   |  Erstes Starten der App |  
+|Vorbedingungen   | keine  | 
+|Eingehende Informationen   |  Default-Werte und Nutzer-Profile | 
+|Ergebnis(se)   | Mehrere Nutzer mit eigenen Default-Werte  | 
+|Ablauf   |  1. Name des Nutzers wird abgefragt 2. Äußerung wird analysiert und gespeichert 3. Default Werte werden einzeln abgefragt und gespeichert| 
 |Alternativen   |  keine |
 |Offene Punkte   |  keine | 
 |Änderungshistorie   |15.11.2018 erstellt - Julia & Philipp   | 
-|Sonstiges, Anmerkungen   | keine  | 
+|Sonstiges, Anmerkungen   | Einstellbare Werte sind zurzeit Personenzahl, Gesprächigkeit, Essgewohnheiten, Allergien.  | 
 
 
 
