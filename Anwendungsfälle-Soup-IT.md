@@ -16,7 +16,7 @@
 |Ablauf   |  1. Name des Nutzers wird abgefragt 2. Äußerung wird analysiert und gespeichert 3. Default Werte werden einzeln abgefragt und gespeichert| 
 |Alternativen   |  keine |
 |Offene Punkte   |  keine | 
-|Änderungshistorie   |15.11.2018 erstellt - Julia & Philipp   | 
+|Änderungshistorie   |15.11.2018 erstellt - Julia & Philipp & Valentin  | 
 |Sonstiges, Anmerkungen   | Einstellbare Werte sind zurzeit Personenzahl, Gesprächigkeit, Essgewohnheiten, Allergien.  | 
 
 
@@ -32,7 +32,7 @@
 |Ablauf   |  1. Äußerung analysieren 2. Zutaten auf Liste schreiben | 
 |Alternativen   |  keine |
 |Offene Punkte   | keine  | 
-|Änderungshistorie   |15.11.2018 erstellt - Julia & Philipp   | 
+|Änderungshistorie   |15.11.2018 erstellt - Julia & Philipp & Valentin  | 
 |Sonstiges, Anmerkungen   | keine  | 
 
 |Name|Rezeptvorschläge bekommen   |  
