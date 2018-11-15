@@ -19,3 +19,117 @@
 |Änderungshistorie   |15.11.2018 erstellt - Julia & Philipp   | 
 |Sonstiges, Anmerkungen   |   | 
 
+
+
+|Name|   |  
+|---|---|
+|Kurzbeschreibung   |   |   
+|Akteure   |   |   
+|Auslöser   |   |  
+|Vorbedingungen   |   | 
+|Eingehende Informationen   |   | 
+|Ergebnis(se)   |   | 
+|Ablauf   |   | 
+|Alternativen   |   |
+|Offene Punkte   |   | 
+|Änderungshistorie   |15.11.2018 erstellt - Julia & Philipp   | 
+|Sonstiges, Anmerkungen   |   | 
+
+|Name|   |  
+|---|---|
+|Kurzbeschreibung   |   |   
+|Akteure   |   |   
+|Auslöser   |   |  
+|Vorbedingungen   |   | 
+|Eingehende Informationen   |   | 
+|Ergebnis(se)   |   | 
+|Ablauf   |   | 
+|Alternativen   |   |
+|Offene Punkte   |   | 
+|Änderungshistorie   |15.11.2018 erstellt - Julia & Philipp   | 
+|Sonstiges, Anmerkungen   |   | 
+
+|Name|   |  
+|---|---|
+|Kurzbeschreibung   |   |   
+|Akteure   |   |   
+|Auslöser   |   |  
+|Vorbedingungen   |   | 
+|Eingehende Informationen   |   | 
+|Ergebnis(se)   |   | 
+|Ablauf   |   | 
+|Alternativen   |   |
+|Offene Punkte   |   | 
+|Änderungshistorie   |15.11.2018 erstellt - Julia & Philipp   | 
+|Sonstiges, Anmerkungen   |   | 
+
+|Name|   |  
+|---|---|
+|Kurzbeschreibung   |   |   
+|Akteure   |   |   
+|Auslöser   |   |  
+|Vorbedingungen   |   | 
+|Eingehende Informationen   |   | 
+|Ergebnis(se)   |   | 
+|Ablauf   |   | 
+|Alternativen   |   |
+|Offene Punkte   |   | 
+|Änderungshistorie   |15.11.2018 erstellt - Julia & Philipp   | 
+|Sonstiges, Anmerkungen   |   | 
+
+|Name|   |  
+|---|---|
+|Kurzbeschreibung   |   |   
+|Akteure   |   |   
+|Auslöser   |   |  
+|Vorbedingungen   |   | 
+|Eingehende Informationen   |   | 
+|Ergebnis(se)   |   | 
+|Ablauf   |   | 
+|Alternativen   |   |
+|Offene Punkte   |   | 
+|Änderungshistorie   |15.11.2018 erstellt - Julia & Philipp   | 
+|Sonstiges, Anmerkungen   |   | 
+
+|Name|   |  
+|---|---|
+|Kurzbeschreibung   |   |   
+|Akteure   |   |   
+|Auslöser   |   |  
+|Vorbedingungen   |   | 
+|Eingehende Informationen   |   | 
+|Ergebnis(se)   |   | 
+|Ablauf   |   | 
+|Alternativen   |   |
+|Offene Punkte   |   | 
+|Änderungshistorie   |15.11.2018 erstellt - Julia & Philipp   | 
+|Sonstiges, Anmerkungen   |   | 
+
+|Name|   |  
+|---|---|
+|Kurzbeschreibung   |   |   
+|Akteure   |   |   
+|Auslöser   |   |  
+|Vorbedingungen   |   | 
+|Eingehende Informationen   |   | 
+|Ergebnis(se)   |   | 
+|Ablauf   |   | 
+|Alternativen   |   |
+|Offene Punkte   |   | 
+|Änderungshistorie   |15.11.2018 erstellt - Julia & Philipp   | 
+|Sonstiges, Anmerkungen   |   | 
+
+|Name|   |  
+|---|---|
+|Kurzbeschreibung   |   |   
+|Akteure   |   |   
+|Auslöser   |   |  
+|Vorbedingungen   |   | 
+|Eingehende Informationen   |   | 
+|Ergebnis(se)   |   | 
+|Ablauf   |   | 
+|Alternativen   |   |
+|Offene Punkte   |   | 
+|Änderungshistorie   |15.11.2018 erstellt - Julia & Philipp   | 
+|Sonstiges, Anmerkungen   |   | 
+
