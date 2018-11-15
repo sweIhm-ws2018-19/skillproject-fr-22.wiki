@@ -121,15 +121,16 @@
 
 |Name|Hilfe   |  
 |---|---|
-|Kurzbeschreibung   |   |   
-|Akteure   |   |   
-|Auslöser   |   |  
-|Vorbedingungen   |   | 
-|Eingehende Informationen   |   | 
-|Ergebnis(se)   |   | 
-|Ablauf   |   | 
+|Kurzbeschreibung   | Der Akteur kann während dem Kochen Musik hören, z.B. während Vorgängen die länger dauern wie Kartoffeln schälen  |   
+|Akteure   |  User |   
+|Auslöser   | Der Akteur sagt Musik |  
+|Vorbedingungen   |  keine | 
+|Eingehende Informationen   |  Art der Musik | 
+|Ergebnis(se)   | Musik wird abgespielt | 
+|Ablauf   | 1. Äußerung analysieren | 
+|         | 2. Gewünschte Musik abspielen |
 |Alternativen   |   |
-|Offene Punkte   |   | 
-|Änderungshistorie   |15.11.2018 erstellt - Julia & Philipp   | 
+|Offene Punkte   |  keine | 
+|Änderungshistorie   |15.11.2018 erstellt - Julia & Philipp & Valentin  | 
 |Sonstiges, Anmerkungen   | keine  | 
 
