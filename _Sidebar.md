@@ -2,7 +2,7 @@
 
 [Home](https://github.com/sweIhm-ws2018-19/skillproject-fr-22/wiki)
 
-[Anwendungsfälle](https://github.com/sweIhm-ws2018-19/skillproject-fr-22/wiki/Anwendungsfalldiagramm-Soup-IT)
+[Anwendungsfälle](https://github.com/sweIhm-ws2018-19/skillproject-fr-22/wiki/Anwendungsfälle)
 
 [Fachklassenmodell](https://github.com/sweIhm-ws2018-19/skillproject-fr-22/wiki/Fachklassenmodell-Soup-IT)
 
