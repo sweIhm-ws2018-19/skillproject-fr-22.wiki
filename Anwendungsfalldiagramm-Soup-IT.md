@@ -131,5 +131,5 @@
 |Alternativen   |   |
 |Offene Punkte   |   | 
 |Änderungshistorie   |15.11.2018 erstellt - Julia & Philipp   | 
-|Sonstiges, Anmerkungen   |   | 
+|Sonstiges, Anmerkungen   | keine  | 
 
