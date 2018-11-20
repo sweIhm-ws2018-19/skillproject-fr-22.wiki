@@ -1,0 +1,1 @@
+_hier kommt unser sprintziel hin (welche user stories wir bis zum 29.11. schaffen wollen)_
