@@ -1,1 +1,5 @@
-_hier kommt unser sprintziel hin (welche user stories wir bis zum 29.11. schaffen wollen)_
+ - Alexa nimmt die Zutaten auf, die man parat hat, und schlägt dann das Rezept mit der größten Übereinstimmung vor
+ - Alexa kann die benötigten Zutaten grammatikalisch richtig vorlesen und spricht zahlen als brüche aus wenn möglich
+ - Wir entscheiden uns ob wir die Rezepte in einem JSON-file speichern oder nach dekorator-pattern Klassen und Objekte 
+   erstellen
+ -
