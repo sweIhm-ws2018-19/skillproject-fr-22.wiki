@@ -2,4 +2,3 @@
  - Alexa kann die benötigten Zutaten grammatikalisch richtig vorlesen und spricht zahlen als brüche aus wenn möglich
  - Wir entscheiden uns ob wir die Rezepte in einem JSON-file speichern oder nach dekorator-pattern Klassen und Objekte 
    erstellen
- -
