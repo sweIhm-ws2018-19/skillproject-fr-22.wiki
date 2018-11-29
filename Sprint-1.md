@@ -4,4 +4,4 @@
  - Wir entscheiden uns ob wir die Rezepte in einem JSON-file speichern oder nach dekorator-pattern Klassen und Objekte 
    erstellen
 
- [x] - Sprintziel erreicht
+- [x] Sprintziel erreicht
