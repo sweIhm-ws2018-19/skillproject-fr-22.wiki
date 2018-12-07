@@ -18,3 +18,12 @@
 - [ ] Präsentation 14.02. (FK14) hier verlinken
 - [ ] Wiki-Seite präsentierfähig 
 
+### UML-Diagramme zu User Stories:
+
+**hier umldiagramme **
+
+Unterschiedliche Rezeptvorschläge
+
+Auswahl eines Rezeptes
+
+schrittweise Zubereitung
