@@ -6,7 +6,7 @@
 
 [Fachklassenmodell](https://github.com/sweIhm-ws2018-19/skillproject-fr-22/wiki/Fachklassenmodell-Soup-IT)
 
-[Prototyp](https://app.invocable.com/projects/50806?version=dev)
+[Prototyp](https://app.invocable.com/projects/50806?version=dev){:target="_blank"}
 
 [Sprint 1](https://github.com/sweIhm-ws2018-19/skillproject-fr-22/wiki/Sprint-1)
 
