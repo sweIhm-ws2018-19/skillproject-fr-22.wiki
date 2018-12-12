@@ -1,4 +1,4 @@
-## unsere Ziele für Sprint 2:
+# unsere Ziele für Sprint 2:
 
 - [ ] Skill ist lauffähig und präsentierbar
 
