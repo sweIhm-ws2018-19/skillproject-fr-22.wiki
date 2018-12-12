@@ -1,6 +1,12 @@
-## Zielsetzung
+# Zielsetzung
 
 ## User Stories
+
+- [ ] Alexas Formulierungen variieren
+
+- [ ] Inspiration von Alexa
+
+- [ ] Alexa kann Zutat (mit Mengenangabe im Kochverlauf) wiederholen
 
 ## TODOs
 
