@@ -1,6 +1,6 @@
 ## Soup-IT
 
-<img src="https://user-images.githubusercontent.com/43878732/49968915-78c84b80-ff27-11e8-9b08-76d6b08a09f2.png" width="1000" height="500">
+<img src="https://user-images.githubusercontent.com/43878732/49968915-78c84b80-ff27-11e8-9b08-76d6b08a09f2.png" width="1000" height="300">
 
 Soup-IT ist eine Anwendung, die den Nutzer bei der Zubereitung von Suppen unterstützen soll. Da das System für Amazon Alexa entwickelt wird, ist es wichtig, dass die komplette User Interaktion auf verbaler Ebene passiert. Das System sieht vor, dass der Nutzer eine Liste von Zutaten vorschlägt, welche ihm zur Verfügung stehen. Auf Basis dieser Informationen soll Alexa eine Liste mit möglichen Rezepten ausgeben, welche die größten Übereinstimmungen mit der gegebenen Zutatenliste haben.
 
