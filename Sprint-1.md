@@ -9,7 +9,7 @@
 - [x] Sprintziel erreicht, Entscheidung ist auf Klassen und Objekte nach dekorator-pattern gefallen, die Objekte werden mithilfe einer json-Datei die alle Rezepte enthält erzeugt
 
 
-### UML-Diagramme
+### UML-Diagramm
 
 ![begrundzutat](https://user-images.githubusercontent.com/43878732/49973270-bd0e1880-ff34-11e8-9539-9880c838b4fc.png)
 
