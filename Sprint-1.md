@@ -11,9 +11,5 @@
 
 ### UML-Diagramme
 
-Begrüßung
-
-Zutat nennen und Rezeptvorschlag bekommen
-
-Sprechpausen
+![begrundzutat](https://user-images.githubusercontent.com/43878732/49973270-bd0e1880-ff34-11e8-9539-9880c838b4fc.png)
 
