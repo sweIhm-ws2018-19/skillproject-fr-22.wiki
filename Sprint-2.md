@@ -4,8 +4,9 @@
  
 ### User Stories 
 
-- [ ] Vorschlagen der Rezepte mit Übereinstimmung (absteigend, max. 6)
-- [ ] Auswahl eines Rezeptes
+- [x] Vorschlagen der Rezepte mit Übereinstimmung (absteigend, max. 6)
+- [x] Auswahl eines Rezeptes
+- [x] Auswahl der Portionenanzahl
 - [ ] schrittweise Zubereitung
 
 
@@ -19,5 +20,5 @@
 - [ ] zu jeder User Story Lösungsidee als UML Diagramm darstellen (z.B. UML Klassen-, Aktivitäts- oder Sequenzdiagramm) 
 - [ ] Statische Code-Analyse mit Sonarqube.
 - [ ] Präsentation 14.02. (FK14) hier verlinken
-- [ ] Wiki-Seite präsentierfähig 
+- [x] Wiki-Seite präsentierfähig 
 
