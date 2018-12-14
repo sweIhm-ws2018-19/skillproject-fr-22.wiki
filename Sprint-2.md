@@ -19,14 +19,3 @@
 - [ ] Präsentation 14.02. (FK14) hier verlinken
 - [ ] Wiki-Seite präsentierfähig 
 
-### UML-Diagramme zu User Stories:
-
-**hier umldiagramme **
-
-#### Klassendiagramm
-
-#### Vorschlagen der Rezepte mit Übereinstimmung (absteigend, max. 6)
-
-#### Auswahl eines Rezeptes
-
-#### schrittweise Zubereitung
