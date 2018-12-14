@@ -4,7 +4,7 @@ Auf diese Seite gehört das, was uns bei der Gestaltung der Wikiseite geholfen h
 
    [Bilder einfügen](#bilder-einfügen)  
    [Code einfügen](#code-einfügen)  
-   [Inhaltsverzeichnis für Wikiseite erstellen](inhaltsverzeichnis-für-wikiseite-erstellen)  
+   [Inhaltsverzeichnis für Wikiseite erstellen](#inhaltsverzeichnis-für-wikiseite-erstellen)  
 
 ## Bilder einfügen
 
