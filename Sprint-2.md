@@ -21,6 +21,7 @@
 - [x] code cleaning (gute Struktur)
 - [x] die exakten Formulierungen vom FK14 Team übernehmen
 - [x] zu jeder User Story Lösungsidee als UML Diagramm darstellen (z.B. UML Klassen-, Aktivitäts- oder Sequenzdiagramm) -> UML Sequenz und UML Klassendiagramme
+- [x] Tests für restliche Klassen und Handler 
 - [ ] Statische Code-Analyse mit Sonarqube.
 - [ ] Präsentation 14.02. (FK14) hier verlinken
 - [x] Wiki-Seite präsentierfähig 
