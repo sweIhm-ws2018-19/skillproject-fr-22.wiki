@@ -16,8 +16,6 @@
 
  - [Anwendungsfälle](https://github.com/sweIhm-ws2018-19/skillproject-fr-22/wiki/Anwendungsfälle-Soup-IT)
 
- - [Fachklassenmodell](https://github.com/sweIhm-ws2018-19/skillproject-fr-22/wiki/Fachklassenmodell-Soup-IT)
-
  - [Sequenzdiagramme](https://github.com/sweIhm-ws2018-19/skillproject-fr-22/wiki/UML)
 
  - [Klassendiagramme](https://github.com/sweIhm-ws2018-19/skillproject-fr-22/wiki/UML-Klassendiagramme)
