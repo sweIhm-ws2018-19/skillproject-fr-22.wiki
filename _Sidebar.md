@@ -2,20 +2,24 @@
 
 [Home](https://github.com/sweIhm-ws2018-19/skillproject-fr-22/wiki)
 
-[Anwendungsfälle](https://github.com/sweIhm-ws2018-19/skillproject-fr-22/wiki/Anwendungsfälle-Soup-IT)
-
-[Fachklassenmodell](https://github.com/sweIhm-ws2018-19/skillproject-fr-22/wiki/Fachklassenmodell-Soup-IT)
-
 [Prototyp](https://app.invocable.com/projects/50806?version=dev)
 
-[Sprint 1](https://github.com/sweIhm-ws2018-19/skillproject-fr-22/wiki/Sprint-1)
+**Sprints**
 
-[Sprint 2](https://github.com/sweIhm-ws2018-19/skillproject-fr-22/wiki/Sprint-2)
+ - [Sprint 1](https://github.com/sweIhm-ws2018-19/skillproject-fr-22/wiki/Sprint-1)
 
-[Sprint 3](https://github.com/sweIhm-ws2018-19/skillproject-fr-22/wiki/Sprint-3)
+ - [Sprint 2](https://github.com/sweIhm-ws2018-19/skillproject-fr-22/wiki/Sprint-2)
 
-UML
+ - [Sprint 3](https://github.com/sweIhm-ws2018-19/skillproject-fr-22/wiki/Sprint-3)
 
-[Sequenzdiagramme](https://github.com/sweIhm-ws2018-19/skillproject-fr-22/wiki/UML)
+**UML**
 
-[Klassendiagramme](https://github.com/sweIhm-ws2018-19/skillproject-fr-22/wiki/UML-Klassendiagramme)
+ - [Anwendungsfälle](https://github.com/sweIhm-ws2018-19/skillproject-fr-22/wiki/Anwendungsfälle-Soup-IT)
+
+ - [Fachklassenmodell](https://github.com/sweIhm-ws2018-19/skillproject-fr-22/wiki/Fachklassenmodell-Soup-IT)
+
+ - [Sequenzdiagramme](https://github.com/sweIhm-ws2018-19/skillproject-fr-22/wiki/UML)
+
+ - [Klassendiagramme](https://github.com/sweIhm-ws2018-19/skillproject-fr-22/wiki/UML-Klassendiagramme)
+
+
