@@ -1,6 +1,6 @@
 # unsere Ziele für Sprint 2
 
-- [ ] Skill ist lauffähig und präsentierbar :tea:
+- [ ] Skill ist lauffähig und präsentierbar 🍜
  
 ### User Stories 
 
