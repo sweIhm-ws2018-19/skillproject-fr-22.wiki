@@ -1,10 +1,6 @@
-# unsere Ziele für Sprint 2:
+# unsere Ziele für Sprint 2
 
-:tea: :tea: :tea: :tea: :tea: :tea: :tea: :tea: :tea: :tea: :tea: :tea:
-
-- [ ] Skill ist lauffähig und präsentierbar
-
-:tea: :tea: :tea: :tea: :tea: :tea: :tea: :tea: :tea: :tea: :tea: :tea:
+- [ ] Skill ist lauffähig und präsentierbar :tea:
  
 ### User Stories 
 
@@ -12,8 +8,6 @@
 - [ ] Auswahl eines Rezeptes
 - [ ] schrittweise Zubereitung
 
-
-:tea: :tea: :tea: :tea: :tea: :tea: :tea: :tea: :tea: :tea: :tea: :tea:
 
 
 ### TODOs 
