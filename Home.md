@@ -6,7 +6,7 @@ Soup-IT ist eine Anwendung, die den Nutzer bei der Zubereitung von Suppen unters
 
 Werden keine Zutaten des Nutzers vorgegeben, erfolgt kein Rezeptvorschlag. Zudem soll es dem Nutzer ermöglicht werden seine Essens-Präferenzen zu spezifizieren. Dadurch schlägt Alexa ausschließlich Rezepte auf Basis dieser Präferenzen vor. Nach der Wahl eines Rezeptes und Angabe der gewünschten Portionen werden alle benötigten Zutaten mit Menge ausgegeben, sodass sich der Nutzer diese zurechtlegen kann. Sollte dem Nutzer für das gewählte Rezept eine Zutat fehlen, so soll es möglich sein, das Rezept zu wechseln oder die fehlende Zutat zur Alexa Einkaufsliste hinzuzufügen und mit dem Rezept zu einem späteren Zeitpunkt fortzufahren. Anderenfalls beginnt die Anwendung den Nutzer Schritt-für-Schritt durch den Kochprozess zu begleiten. Der Nutzer soll den Ausgabefluss der Rezeptzubereitung selbst mit „weiter“ und „zurück“ steuern können. 
 
-🍜 🍜 🍜 🍜 🍜 🍜 🍜 🍜 🍜 🍜 🍜 🍜 🍜 🍜 🍜 🍜 🍜 🍜 🍜 🍜 🍜 🍜 🍜 🍜 🍜 🍜 🍜 🍜 🍜 🍜 🍜 🍜 🍜 🍜 🍜 🍜 🍜 
+ 🍜 🍜 🍜 🍜 🍜 🍜 🍜 🍜 🍜 🍜 🍜 🍜 🍜 🍜 🍜 🍜 🍜 🍜 🍜 🍜 🍜 🍜 🍜 🍜 🍜 🍜 🍜 
 
 
 ## Hauptziele und Zielgruppen 
