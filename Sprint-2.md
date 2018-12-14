@@ -1,14 +1,22 @@
 # unsere Ziele für Sprint 2:
 
+:tea: :tea: :tea: :tea: :tea: :tea: :tea: :tea: :tea: :tea: :tea: :tea:
+
 - [ ] Skill ist lauffähig und präsentierbar
 
-### User Stories
+:tea: :tea: :tea: :tea: :tea: :tea: :tea: :tea: :tea: :tea: :tea: :tea:
+ 
+### User Stories 
 
 - [ ] Vorschlagen der Rezepte mit Übereinstimmung (absteigend, max. 6)
 - [ ] Auswahl eines Rezeptes
 - [ ] schrittweise Zubereitung
 
-### TODOs
+
+:tea: :tea: :tea: :tea: :tea: :tea: :tea: :tea: :tea: :tea: :tea: :tea:
+
+
+### TODOs 
 
 - [x] Tests schreiben
 - [x] weitere Rezepte ins json-File schreiben
