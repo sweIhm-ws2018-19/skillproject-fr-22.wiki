@@ -4,10 +4,13 @@
  
 ### User Stories 
 
-- [x] Vorschlagen der Rezepte mit Übereinstimmung (absteigend, max. 6)
-- [x] Auswahl eines Rezeptes
-- [x] Auswahl der Portionenanzahl
-- [ ] schrittweise Zubereitung
+ 🥄   Vorschlagen der Rezepte mit Übereinstimmung (absteigend, max. 6)
+
+🥄   Auswahl eines Rezeptes
+
+🥄   Auswahl der Portionenanzahl
+
+🥄   schrittweise Zubereitung
 
 
 
