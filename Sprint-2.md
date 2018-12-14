@@ -1,6 +1,6 @@
 # unsere Ziele für Sprint 2
 
-- [ ] Skill ist lauffähig und präsentierbar 🍜
+- [x] Skill ist lauffähig und präsentierbar 🍜
  
 ### User Stories 
 
@@ -20,7 +20,7 @@
 - [x] weitere Rezepte ins json-File schreiben
 - [x] code cleaning (gute Struktur)
 - [x] die exakten Formulierungen vom FK14 Team übernehmen
-- [ ] zu jeder User Story Lösungsidee als UML Diagramm darstellen (z.B. UML Klassen-, Aktivitäts- oder Sequenzdiagramm) 
+- [x] zu jeder User Story Lösungsidee als UML Diagramm darstellen (z.B. UML Klassen-, Aktivitäts- oder Sequenzdiagramm) -> UML Sequenz und UML Klassendiagramme
 - [ ] Statische Code-Analyse mit Sonarqube.
 - [ ] Präsentation 14.02. (FK14) hier verlinken
 - [x] Wiki-Seite präsentierfähig 
