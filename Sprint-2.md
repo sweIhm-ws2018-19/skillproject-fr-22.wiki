@@ -23,6 +23,6 @@
 - [x] zu jeder User Story Lösungsidee als UML Diagramm darstellen (z.B. UML Klassen-, Aktivitäts- oder Sequenzdiagramm) -> UML Sequenz und UML Klassendiagramme
 - [x] Tests für restliche Klassen und Handler 
 - [x] Statische Code-Analyse mit Sonarqube.
-- [ ] Präsentation 14.02. (FK14) hier verlinken
+- [x] Präsentation 14.02. (FK14) hier verlinken: [Soup it.pptx](https://github.com/sweIhm-ws2018-19/skillproject-fr-22/files/2685169/Soup.it.pptx)
 - [x] Wiki-Seite präsentierfähig 
 
