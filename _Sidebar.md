@@ -12,6 +12,10 @@
 
  - [Sprint 3](https://github.com/sweIhm-ws2018-19/skillproject-fr-22/wiki/Sprint-3)
 
+**Präsentationen**
+
+ - [14.12.](https://github.com/sweIhm-ws2018-19/skillproject-fr-22/files/2685169/Soup.it.pptx)
+
 **UML**
 
  - [Anwendungsfälle](https://github.com/sweIhm-ws2018-19/skillproject-fr-22/wiki/Anwendungsfälle-Soup-IT)
