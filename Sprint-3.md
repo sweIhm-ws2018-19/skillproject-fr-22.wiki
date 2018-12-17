@@ -10,4 +10,6 @@
 
 ## TODOs
 
+- [ ] einheiliche Zutatnamen im jsonfile
+
 ## UML
