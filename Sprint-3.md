@@ -12,4 +12,6 @@
 
 - [ ] einheiliche Zutatnamen im jsonfile
 
+- [ ] weitere UML Diagramme ergänzen
+
 ## UML
