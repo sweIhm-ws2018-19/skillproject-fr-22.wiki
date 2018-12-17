@@ -25,4 +25,5 @@
 - [x] Statische Code-Analyse mit Sonarqube.
 - [x] Präsentation 14.02. (FK14) hier verlinken: [Soup it.pptx](https://github.com/sweIhm-ws2018-19/skillproject-fr-22/files/2685169/Soup.it.pptx)
 - [x] Wiki-Seite präsentierfähig 
+- [x] Soup IT 2.0 Release
 
