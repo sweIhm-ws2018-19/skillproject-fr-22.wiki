@@ -13,5 +13,7 @@
 - [ ] einheiliche Zutatnamen im jsonfile
 
 - [ ] weitere UML Diagramme ergänzen
+- [ ] Beta-Test
+- [ ] Beta-Test Requirements
 
 ## UML
